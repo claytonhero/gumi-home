@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>가수 거미</title>
+<meta name="claude:search" content="가수 거미(Gummy)를 소개하는 개인 감상용 비공식 팬 페이지. 무대 사진이 첫 화면을 채우고 프로필, 대표곡, 앨범 표지 연표, 수상과 방송, 사진, 2026 전국투어 일정이 이어진다. 곡을 골라 유튜브에서 찾아 들을 수 있다. 아티스트 소개, 디스코그래피 웹사이트.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;800&family=IBM+Plex+Sans+KR:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--wine:#560d2c;--deep:#2b0617;--pink:#f9d5da;--red:#ff5d47;--soft:#e7aebb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+body{margin:0;background:var(--wine);color:var(--pink);font:17px/1.7 'IBM Plex Sans KR','Apple SD Gothic Neo',sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,.big{font-family:Hahmlet,'AppleMyungjo',serif;font-weight:800;line-height:1.15;margin:0}
+h2{font-size:clamp(32px,4.6vw,50px)}p{margin:0;max-width:36em}a{color:inherit}
+ul,ol{list-style:none;margin:0;padding:0}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{width:min(1240px,100% - clamp(32px,10vw,120px));margin-inline:auto}
+section{padding-block:clamp(56px,8vw,104px)}
+.dark{background:var(--deep)}.light{background:var(--pink);color:var(--deep)}
+.head{display:grid;gap:14px;margin-bottom:clamp(28px,4vw,48px)}
+header{position:relative;overflow:hidden;min-height:min(780px,100svh);display:grid;grid-template-rows:auto 1fr}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:14px;position:relative;z-index:2}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+.hero{align-self:end;padding-block:40px clamp(40px,6vw,76px);position:relative;z-index:2}
+h1{font-size:clamp(88px,15vw,196px);line-height:.95;margin-left:-.04em}
+.hero p{font-size:clamp(17px,1.7vw,20px);max-width:22em;margin:20px 0 26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--red);color:var(--deep);font-weight:600;text-decoration:none;border-radius:99px}
+#art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#2b0617e6,#2b061766 45%,transparent 65%),linear-gradient(0deg,#2b061799,transparent 45%)}
+.name{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,90px);align-items:center}
+.name p+p{margin-top:16px}
+figure{margin:0}figure img{width:100%;display:block;object-fit:cover}figcaption{font-size:14px;line-height:1.5;margin-top:10px}.name img{aspect-ratio:4/5}.ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.ph img{aspect-ratio:2/3;object-position:50% 0}.cv{aspect-ratio:1;width:100%;object-fit:cover;display:grid;place-items:center;text-align:center;padding:16px;margin-bottom:16px;background:var(--wine);font:800 24px Hahmlet,serif}img.cv{padding:0;display:block}.th{width:64px;height:64px;object-fit:cover;display:block}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;margin:28px 0 0;font-size:16px}dt{font-weight:600}dd{margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:10px}
+button{font:600 16px 'IBM Plex Sans KR',sans-serif;min-height:44px;padding:0 20px;border-radius:99px;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--pink);color:var(--deep);border-color:var(--pink)}
+#songs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}
+#songs a{display:grid;grid-template-columns:82px 64px 1fr auto;gap:16px;align-items:center;padding:16px 0;border-top:1px solid #8b3554;text-decoration:none;height:100%}
+#songs a:hover h3{text-decoration:underline;text-underline-offset:5px}
+#songs h3{font-size:22px;line-height:1.3}#songs small,.al small{font-size:15px;color:var(--soft)}
+.big{font-size:38px;white-space:nowrap}.big i{font:600 15px 'IBM Plex Sans KR',sans-serif;margin-left:2px}.one{color:var(--red)}
+.note{font-size:15px;color:var(--soft);margin-top:24px}
+.bar{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+#albums{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px;scrollbar-color:var(--red) transparent}
+.al{flex:0 0 236px;scroll-snap-align:start}.al h3{font-size:21px;line-height:1.3;margin:2px 0 6px}.al p{font-size:16px;line-height:1.55}
+.two{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(40px,7vw,100px)}
+.reign{font-size:clamp(88px,12.5vw,158px);line-height:1.1;margin:16px 0 40px;color:#b3202f}
+.aw li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:13px 0;border-top:1px solid #c98d9b}.aw b{font-weight:600;display:block}
+.two h3{font-size:28px;margin-bottom:18px}
+#tour{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px}
+#tour li{border-top:3px solid var(--soft);padding-top:14px}#tour .big{font-size:36px}#tour li.past{opacity:.62}#tour li.next{border-color:var(--red)}#tour .next em{color:var(--red)}
+#tour em{font-style:normal;font-weight:600;font-size:15px;display:block}
+footer{background:var(--deep);padding-block:48px;font-size:15px}footer .links{display:flex;flex-wrap:wrap;gap:4px 26px;margin-bottom:22px;font-size:17px;font-weight:600}footer .links a{display:flex;align-items:center;min-height:44px}footer p{max-width:60em;color:var(--soft);margin-top:10px}
+@media(max-width:800px){#songs,.two{grid-template-columns:minmax(0,1fr)}.name{grid-template-columns:minmax(0,1fr)}.ph{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}#tour{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){header{min-height:740px}#art{height:72%;object-position:70% 50%}header::after{background:linear-gradient(0deg,var(--wine) 30%,transparent 62%)}#songs a{grid-template-columns:68px 64px 1fr;gap:12px}#songs .go{display:none}nav{gap:0 18px}#tour .big{font-size:30px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header>
+<img id="art" src="img/p2011.jpg" alt="무대에서 마이크를 잡고 노래하는 거미, 2011년">
+<nav class="in" aria-label="주요 메뉴"><a href="#name">이름</a><a href="#music">대표곡</a><a href="#album">앨범</a><a href="#record">기록</a><a href="#photo">사진</a><a href="#live">공연</a></nav>
+<div class="hero in"><h1>거미</h1><p>2003년에 데뷔한 R&amp;B·발라드 가수. ‘기억상실’부터 ‘You Are My Everything’까지, 이별 노래와 드라마의 명장면을 불러 왔습니다.</p><a class="btn" href="#music">대표곡 보기</a></div>
+</header>
+<main>
+<section id="name" class="light"><div class="in name"><figure><img src="img/p2022.jpg" alt="정면을 보고 웃는 거미"><figcaption>2022년 8월. 사진 수원시립합창단, CC BY 3.0</figcaption></figure><div>
+<h2>크고 아름답게</h2><p style="margin-top:18px">예명 ‘거미’는 클 거(巨)에 아름다울 미(美)를 씁니다. 거미줄에 걸린 것처럼 한번 들으면 헤어날 수 없다는 뜻도 함께 담겼습니다.</p>
+<dl><dt>본명</dt><dd>박지연</dd><dt>출생</dt><dd>1981년 4월 8일, 전남 완도</dd><dt>데뷔</dt><dd>2003년 2월, 정규 1집 《Like Them》</dd><dt>전공</dt><dd>동덕여자대학교 실용음악과</dd><dt>소속</dt><dd>YG엔터테인먼트, 씨제스를 거쳐 2024년 6월부터 아메바컬쳐</dd></dl></div></div></section>
+<section id="music"><div class="in"><div class="head"><h2>대표곡</h2><p>큰 숫자는 국내 디지털 차트 최고 순위입니다. 곡을 누르면 유튜브 검색으로 이어집니다.</p><div class="tabs" id="tabs"><button id="t-all" data-k="" aria-pressed="true">전체</button><button id="t-ost" data-k="o" aria-pressed="false">드라마 OST</button><button id="t-alb" data-k="a" aria-pressed="false">앨범·싱글</button></div></div>
+<ul id="songs"></ul><p class="note">순위 자리에 연도가 있는 곡은 확인한 자료에 순위가 없는 곡입니다.</p></div></section>
+<section id="album" class="dark"><div class="in"><div class="head bar"><h2>앨범 연표</h2><div class="tabs"><button id="prev">이전</button><button id="nxt">다음</button></div></div><ol id="albums" tabindex="0" aria-label="앨범 목록, 좌우로 넘기기"></ol></div></section>
+<section id="record" class="light"><div class="in two"><div><h2>복면가왕</h2><div class="big reign">4연승</div><p>2015년 MBC 〈복면가왕〉에서 ‘소녀의 순정 코스모스’라는 이름으로 13대부터 16대까지 가왕 자리를 지켰습니다.</p><p style="margin-top:16px">2011년 〈나는 가수다〉에 출연했고, 2015년에는 〈히든싱어 4〉에서 자신의 모창 능력자들과 겨뤄 우승했습니다. 2016년에는 〈슈퍼스타K 2016〉 심사위원을 맡았습니다.</p></div>
+<div><h3>주요 수상</h3><ul class="aw" id="aw"></ul></div></div></section>
+<section id="photo" class="dark"><div class="in"><div class="head"><h2>사진</h2></div><div class="ph">
+<figure><img src="img/p2016.jpg" alt="빨간 가죽 재킷을 입고 노래하는 거미" loading="lazy"><figcaption>2016년 5월, 고려대 입실렌티. 사진 월아조운, CC BY 4.0</figcaption></figure>
+<figure><img src="img/p2010b.jpg" alt="멜론 뮤직 어워드에 참석한 거미" loading="lazy"><figcaption>2010년 12월, 멜론 뮤직 어워드. 사진 KIYOUNG KIM, CC BY 2.0</figcaption></figure>
+<figure><img src="img/p2010a.jpg" alt="같은 날 시상식장의 거미" loading="lazy"><figcaption>같은 날 멜론 뮤직 어워드. 사진 KIYOUNG KIM, CC BY 2.0</figcaption></figure></div></div></section>
+<section id="live"><div class="in"><div class="head"><h2>2026–27 전국투어 ‘LOVE’</h2><img src="img/c_perfect.jpg" alt="Perfect World 표지" style="width:180px"><p>2026년 10월 28일 싱글 ‘Perfect World’를 내고, 11월 성남에서 투어를 시작했습니다. 서울 공연에는 김준수와 산다라박이 게스트로 함께했습니다.</p></div><ol id="tour"></ol><p class="note">보도된 일정 기준입니다. 예매 전에 소속사 공지를 확인하세요.</p></div></section>
+</main>
+<footer><div class="in"><div class="links"><a href="https://www.instagram.com/gummy_official_/">인스타그램</a><a href="https://www.youtube.com/channel/UCgsyE-LCoaHPKyk3rCnapAg">유튜브</a><a href="https://www.amoebaculture.com/artists/92">아메바컬쳐</a><a href="https://cafe.daum.net/jymint">팬카페</a></div>
+<p>거미를 소개하는 비공식 페이지이며, 본인이나 소속사와 관련이 없습니다. 개인 감상용으로 만들었습니다. 음반 표지의 저작권은 각 권리자에게 있습니다(출처 Apple Music). 첫 화면 사진은 2011년 11월, 관인생략, CC BY-SA 3.0. 사진은 모두 <a href="https://commons.wikimedia.org/wiki/Category:Gummy_(singer)">위키미디어 공용</a>에서 가져와 화면에 맞게 잘라 보여 줍니다.</p>
+<p>자료: <a href="https://ko.wikipedia.org/wiki/거미_(가수)">위키백과 한국어판</a>, <a href="https://en.wikipedia.org/wiki/Gummy_(singer)">영어판</a>, <a href="https://www.rnx.kr/news/articleView.html?idxno=892392">RNX 투어 일정</a>, <a href="https://www.sportsworldi.com/newsView/20261019507145">스포츠월드</a>, <a href="https://m.news.nate.com/view/20261214n04256">네이트 뉴스</a>. 2026년 12월 19일 정리.</p></div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+// [곡명, 설명, 연도, 최고 순위(없으면 0), 분류, 표지]
+const songs=[['You Are My Everything','태양의 후예 OST',2016,1,'o','sun'],['기억해줘요 내 모든 날과 그때를','호텔 델루나 OST',2019,1,'o','luna'],['구르미 그린 달빛','구르미 그린 달빛 OST',2016,2,'o','moon'],['눈꽃','그 겨울, 바람이 분다 OST',2013,3,'o','winter'],['사랑은 없다','미니 1집 《Loveless》',2010,3,'a','loveless'],['남자라서','미니 1집 《Loveless》',2010,4,'a','loveless'],['죽어도 사랑해','대물 OST',2010,5,'o','big'],['사랑했으니..됐어','미니 2집 타이틀',2014,5,'a','loved'],['낮과 밤','주군의 태양 OST',2013,8,'o','master'],['기억상실','정규 2집 《It’s Different》',2004,0,'a','diff'],['친구라도 될 걸 그랬어','정규 1집 《Like Them》',2003,28,'a','like'],['미안해요 (feat. T.O.P)','정규 4집 《Comfort》',2008,0,'a','comfort']];
+const draw=k=>$('songs').innerHTML=songs.filter(s=>!k||s[4]===k).map(([t,d,y,r,,c])=>`<li><a href="https://www.youtube.com/results?search_query=${encodeURIComponent('거미 '+t)}"><span class="big ${r===1?'one':''}">${r?r+'<i>위</i>':`<span style="font-size:24px">${y}</span>`}</span><img class="th" src="img/c_${c}.jpg" alt="" loading="lazy"><span><h3>${t}</h3><small>${d}${r?', '+y:''}</small></span><small class="go">듣기</small></a></li>`).join('');
+draw('');
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('tabs').children)x.setAttribute('aria-pressed',x===b);draw(b.dataset.k)};
+const albums=[['2003.02','Like Them','정규 1집','그대 돌아오면, 친구라도 될 걸 그랬어','like'],['2004.09','It’s Different','정규 2집','기억상실, 날 그만 잊어요','diff'],['2005.09','For the Bloom','정규 3집','아니, 어른아이','bloom'],['2006.04','Unplugged','언플러그드 앨범','자료에 따라 라이브 또는 리메이크 앨범으로 분류'],['2008.03','Comfort','정규 4집','미안해요','comfort'],['2010.04','Loveless','미니 1집','남자라서, 사랑은 없다','loveless'],['2013.04','Fate(s)','일본 미니앨범','2011년 《Loveless》에 이은 일본 발매작'],['2014.06','사랑했으니..됐어','미니 2집','사랑했으니..됐어','loved'],['2015.04','Fall in Memory','리메이크 앨범','해줄 수 없는 일','fall'],['2017.06','Stroke','정규 5집','I I YO (feat. 길)','stroke']];
+$('albums').innerHTML=albums.map(([y,t,k,s,c])=>`<li class="al">${c?`<img class="cv" src="img/c_${c}.jpg" alt="${t} 표지">`:`<div class="cv">${t}</div>`}<small>${y} · ${k}</small><h3>${t}</h3><p>${s}</p></li>`).join('');
+const mv=d=>$('albums').scrollBy({left:d*264*Math.max(1,Math.floor($('albums').clientWidth/264)-1),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('prev').onclick=()=>mv(-1);$('nxt').onclick=()=>mv(1);
+$('aw').innerHTML=[[2004,'골든디스크 본상','기억상실'],[2005,'한국대중음악상 최우수 R&B·소울 음반','It’s Different'],[2010,'MAMA 베스트 보컬 퍼포먼스','남자라서'],[2017,'제31회 골든디스크 베스트 OST','You Are My Everything'],[2019,'멜론 뮤직 어워드 베스트 OST','기억해줘요 내 모든 날과 그때를'],[2019,'MAMA 베스트 OST','기억해줘요 내 모든 날과 그때를']].map(([y,a,s])=>`<li><span>${y}</span><span><b>${a.replace('&','&amp;')}</b>${s}</span></li>`).join('');
+const now=new Date();let found=0;
+$('tour').innerHTML=[['성남','11월 21–22일',2026,11,22],['부산','11월 28–29일',2026,11,29],['대전','12월 5–6일',2026,12,6],['서울','12월 12–13일',2026,12,13],['대구','12월 19–20일',2026,12,20],['광주','12월 25–26일',2026,12,26],['인천','12월 31일',2026,12,31],['용인','2027년 1월 9–10일',2027,1,10]].map(([c,d,y,m,e])=>{const past=now>=new Date(y,m-1,e+1),nx=!past&&!found++;return`<li class="${past?'past':nx?'next':''}"><em>${past?'종료':nx?'이번 공연':'예정'}</em><span class="big">${c}</span><div>${d}</div></li>`}).join('');
+}</script></body></html>
